@@ -2,6 +2,11 @@
 
 Aplikacja służąca do łatwego czyszczenia i porządkowania galerii zdjęć na telefonie. W aplikacji wyświetlają się zdjęcia – przesunięcie w **lewo** powoduje usunięcie zdjęcia, a w **prawo** jego pozostawienie. Po wykonaniu gestu wyświetla się kolejne zdjęcie.
 
+## Autorzy
+
+* Róża Podziemska
+* Matylda Szmigielska
+
 ## Funkcjonalności
 
 1. **Gesty do zarządzania zdjęciami** – przesunięcie w lewo (usunięcie) lub w prawo (zostawienie), z automatycznym przejściem do kolejnego zdjęcia.
